@@ -1,1 +1,1 @@
-Welcome to the grocery wiki!
+[Functional Requirements Document](https://github.com/venegasj/grocery/wiki/Functional-Requirements-Document)
