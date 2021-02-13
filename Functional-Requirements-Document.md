@@ -25,3 +25,6 @@
 | 21 |A user should be able to order food with the deli associate| Medium | None |
 | 22 |A user should be able contact delivery driver | Medium | None |
 | 23 |A user should be able to track deliver driver| Medium | None |
+| 24 |A user should be able to add items to cart | High | None |
+| 25 |A user should be able to add items to wish list | High | None |
+
