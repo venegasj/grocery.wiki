@@ -29,7 +29,8 @@
 | 25 |A user should be able to add items to wish list | High | None |
 | 26 |A user should be able to pay for items with cashier | High | None |
 | 27 |A user should be able to pay for items with card | High | None |
-| 28 |A user should be able to pay for items with Paypal | High | None |
+| 28 |A user should be able to pay for items with PayPal | High | None |
 | 29 |A user should be able to verify their age with a cashier | High | None |
+
 
 
